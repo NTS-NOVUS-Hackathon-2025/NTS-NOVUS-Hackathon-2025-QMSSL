@@ -1,0 +1,9 @@
+No external source code used.
+Chatgpt was used to learn certain syntax.
+Key problems faced:
+-lack of familiarity and knowledge regarding javascript
+-failure of api inclusion; chatbot created manually 
+-openAI library of python could not be installed because of old version of IDLE
+Our objective was to create a software that is easily accessible and user-friendly, 
+Our version of SafeNest is console-based including an interactive chatbot offering help and support according to the needs of the user, along with suggestions regarding additional support if required. The user can report their complaints both anonymously and explicitly, according to their preference and get the necessary help. We offer an admin hub for the reports to reach an adult or a teacher so that they can take necessary actions accordingly. 
+The emtire experience was one of great enjoyment and learning. We were faced with foreign concepts and alien problems, some of which we tried our best to resolve and others which will be like a lesson for future endeavours. Further on, to enhance the project, we would like to provide the user a better developed UI.
